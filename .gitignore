@@ -1,0 +1,25 @@
+# Environnements virtuels & Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Checkpoints intermédiaires lourds et logs temporaires (l'adaptateur LoRA final est conservé)
+resultats/checkpoints/
+resultats/*.log
+resultats_essai/
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+__MACOSX/
+*.zip
+
+# Fichiers Hugging Face / cache local
+.cache/
+wandb/

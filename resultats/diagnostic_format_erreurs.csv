@@ -1,0 +1,5 @@
+,Avant,Après
+JSON brut valide (%),0.0,100.0
+Sans balises Markdown (%),0.0,100.0
+Dates ISO brutes (%),6.67,100.0
+Factures avec erreurs,11.0,19.0
